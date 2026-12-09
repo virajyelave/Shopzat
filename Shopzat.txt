@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopzat | Prime Highway-Touch Commercial Shops in Kalantrewadi, Karad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --primary-light: #ccfbf1;
+      --accent: #f59e0b;
+      --accent-hover: #d97706;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 10px 25px rgba(15, 23, 42, 0.08);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--primary);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      letter-spacing: -0.5px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .btn-nav {
+      background: var(--primary);
+      color: #fff !important;
+      padding: 0.6rem 1.2rem;
+      border-radius: 999px;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .btn-nav:hover {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #042f2e 0%, #0f766e 60%, #134e4a 100%);
+      color: #ffffff;
+      padding: 5rem 1.5rem 4.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.2);
+      border: 1px solid rgba(245, 158, 11, 0.5);
+      color: #fcd34d;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      margin-bottom: 1.25rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4vw, 3.25rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #e2e8f0;
+      margin-bottom: 2rem;
+      max-width: 600px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 700;
+      padding: 0.9rem 1.75rem;
+      border-radius: 12px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.2s;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      font-weight: 600;
+      padding: 0.9rem 1.75rem;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius);
+      padding: 2rem;
+    }
+
+    .hero-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+      color: #fcd34d;
+    }
+
+    .hero-highlights {
+      list-style: none;
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .hero-highlights li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      font-size: 0.96rem;
+    }
+
+    /* Section Defaults */
+    section {
+      padding: 4.5rem 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 3rem;
+    }
+
+    .section-tag {
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.75rem, 3vw, 2.4rem);
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    /* Amenities & Location Advantage Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .feature-card {
+      background: var(--surface);
+      padding: 1.75rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .feature-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--primary-light);
+      color: var(--primary);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .feature-card h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .feature-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Location Banner */
+    .location-banner {
+      background: linear-gradient(to right, #ecfdf5, #fef3c7);
+      border: 1px solid #a7f3d0;
+      border-radius: var(--radius);
+      padding: 2.25rem;
+      margin-top: 2.5rem;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .location-banner h3 {
+      font-size: 1.4rem;
+      color: #064e3b;
+      margin-bottom: 0.6rem;
+    }
+
+    .location-banner p {
+      color: #1e293b;
+      margin-bottom: 0.75rem;
+    }
+
+    .address-pill {
+      display: inline-block;
+      background: #ffffff;
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      font-weight: 600;
+      color: var(--primary-dark);
+      border: 1px solid #cbd5e1;
+      font-size: 0.95rem;
+    }
+
+    .perks-list {
+      list-style: none;
+      display: grid;
+      gap: 0.6rem;
+      font-weight: 600;
+      color: #065f46;
+    }
+
+    /* Location View Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .gallery-item {
+      background: var(--surface);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .media-wrapper {
+      position: relative;
+      width: 100%;
+      height: 260px;
+      background: #0f172a;
+      overflow: hidden;
+    }
+
+    .media-wrapper video,
+    .media-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-caption {
+      padding: 1rem 1.25rem;
+    }
+
+    .gallery-caption h4 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .gallery-caption p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Three-Tier Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      align-items: stretch;
+    }
+
+    .price-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2.25rem 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+    }
+
+    .price-card.featured {
+      border: 2px solid var(--primary);
+      box-shadow: var(--shadow-md);
+      transform: scale(1.02);
+    }
+
+    .popular-tag {
+      position: absolute;
+      top: -14px;
+      right: 20px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+
+    .tier-name {
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin-bottom: 0.35rem;
+    }
+
+    .tier-subtitle {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .price-amount {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .price-amount span {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .tier-features {
+      list-style: none;
+      display: grid;
+      gap: 0.8rem;
+      margin-bottom: 2rem;
+    }
+
+    .tier-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
+
+    .tier-features li::before {
+      content: "✓";
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    .btn-tier {
+      width: 100%;
+      text-align: center;
+      padding: 0.85rem;
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      background: var(--bg);
+      color: var(--primary);
+      border: 1px solid var(--primary);
+      transition: all 0.2s;
+      cursor: pointer;
+    }
+
+    .price-card.featured .btn-tier,
+    .btn-tier:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Inquiry Form & Direct Contact */
+    .contact-section {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.5rem;
+      background: var(--surface);
+      padding: 2.75rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.1rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    input, select, textarea {
+      padding: 0.8rem 1rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      transition: border-color 0.2s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .contact-info-box {
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: var(--radius);
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .contact-info-box h3 {
+      font-size: 1.4rem;
+      margin-bottom: 0.75rem;
+      color: #fcd34d;
+    }
+
+    .contact-details {
+      list-style: none;
+      display: grid;
+      gap: 1.25rem;
+      margin: 1.5rem 0;
+    }
+
+    .contact-details li strong {
+      display: block;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #94a3b8;
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-details a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .contact-details a:hover {
+      color: #fcd34d;
+    }
+
+    .owner-badge {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      padding: 1rem;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      color: #a7f3d0;
+    }
+
+    .form-status {
+      margin-top: 1rem;
+      padding: 0.9rem 1rem;
+      border-radius: 10px;
+      background: #dcfce7;
+      color: #166534;
+      font-weight: 600;
+      display: none;
+    }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #94a3b8;
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      margin-top: 4rem;
+      font-size: 0.92rem;
+    }
+
+    footer strong {
+      color: #ffffff;
+    }
+
+    @media (max-width: 900px) {
+      .hero-inner,
+      .location-banner,
+      .contact-section {
+        grid-template-columns: 1fr;
+      }
+      .price-card.featured {
+        transform: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+      .contact-section {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">Shop<span>zat</span></a>
+      <nav>
+        <ul>
+          <li><a href="#features">Why Shopzat</a></li>
+          <li><a href="#location-view">Location View</a></li>
+          <li><a href="#pricing">Shop Plans</a></li>
+          <li><a href="#enquiry" class="btn-nav">Book a Shop</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="badge">Prime Highway Commercial Hub • Kalantrewadi</span>
+        <h1>Launch & Grow Your Business Right on the Highway</h1>
+        <p>
+          High-visibility highway-touch commercial shops in Kalantrewadi, Umbraj (Karad, Satara) — right near the Village Council and bustling local marketplace, complete with spacious car parking, natural tree shade, and 24/7 owner support.
+        </p>
+        <div class="hero-actions">
+          <a href="#enquiry" class="btn-primary">Apply for a Shop Today →</a>
+          <a href="#pricing" class="btn-outline">Explore Rent Tiers</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>📍 Quick Property Snapshot</h3>
+        <ul class="hero-highlights">
+          <li>🛣️ <strong>Direct Highway Frontage:</strong> Unmatched visibility for daily commuters & travelers.</li>
+          <li>🏛️ <strong>Prime Landmark:</strong> Steps away from Village Council (Gram Panchayat) Kalantrewadi & local market.</li>
+          <li>🚗 <strong>Ample Car Parking:</strong> Hassle-free dedicated parking space for customers & delivery vehicles.</li>
+          <li>🌳 <strong>Cool & Green Campus:</strong> Surrounded by mature trees providing natural shade all day.</li>
+          <li>💧 <strong>24/7 Water & Clean Toilets:</strong> Hygienic sanitation & uninterrupted water supply.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why Choose Shopzat & Location Highlights -->
+  <section id="features">
+    <div class="section-header">
+      <span class="section-tag">Built for Business Success</span>
+      <h2>Everything Your Customers & Staff Need</h2>
+      <p>Designed to give shopkeepers maximum footfall, convenience, and peace of mind in the heart of Kalantrewadi.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🛣️</div>
+        <h3>Highway-Touch Frontage</h3>
+        <p>Directly facing the busy main road connecting Umbraj & Karad, ensuring steady walk-ins and effortless brand visibility.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🏪</div>
+        <h3>Steps from Local Marketplace</h3>
+        <p>Located right beside the bustling Kalantrewadi market area and Village Council, bringing ready-made daily shopper traffic.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🚗</div>
+        <h3>Spacious Car & Bike Parking</h3>
+        <p>Wide open frontage and dedicated parking space so your customers never have to worry about stopping or parking.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🌳</div>
+        <h3>Natural Tree Shade</h3>
+        <p>Surrounded by lush, mature trees that keep the premises cool, welcoming, and comfortable even during peak afternoons.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">💧</div>
+        <h3>24/7 Water & Clean Toilets</h3>
+        <p>Round-the-clock fresh water supply and well-maintained, hygienic washroom facilities for shop owners and visitors.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🤝</div>
+        <h3>24/7 Nearby Landowner Support</h3>
+        <p>The property owner resides right nearby, guaranteeing immediate on-site assistance, security, and smooth maintenance.</p>
+      </div>
+    </div>
+
+    <!-- Creative Location Advantage Banner -->
+    <div class="location-banner">
+      <div>
+        <h3>📌 Strategic Growth Corridor: Kalantrewadi, Umbraj – Karad</h3>
+        <p>
+          Positioned at the commercial pulse of Satara district, Shopzat connects local village shoppers with high-speed highway commuters. Whether you are opening a quick-stop snack outlet, hardware store, medical shop, or flagship clothing showroom, your business sits where everyone passes.
+        </p>
+        <div class="address-pill">
+          📍 Kalantrewadi, Umbraj, Karad, Dist. Satara (Near Village Council Kalantrewadi)
+        </div>
+      </div>
+      <ul class="perks-list">
+        <li>✔ High daily vehicle & pedestrian traffic</li>
+        <li>✔ Active neighboring hotels & commercial outlets</li>
+        <li>✔ Peaceful, green & safe business environment</li>
+        <li>✔ Easy loading/unloading access for commercial goods</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Location View Media Gallery -->
+  <section id="location-view">
+    <div class="section-header">
+      <span class="section-tag">Real On-Site Views</span>
+      <h2>Explore the Shopzat Location</h2>
+      <p>Take a closer look at our highway frontage, wide parking area, tree-shaded surroundings, and commercial setup.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <div class="media-wrapper">
+          <video src="location1.mp4" autoplay loop muted playsinline controls></video>
+        </div>
+        <div class="gallery-caption">
+          <h4>Highway Frontage & Open View</h4>
+          <p>Clear visibility from the main Umbraj–Karad highway stretch.</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="media-wrapper">
+          <video src="location2.mp4" autoplay loop muted playsinline controls></video>
+        </div>
+        <div class="gallery-caption">
+          <h4>Commercial Shop Row</h4>
+          <p>Ready-to-customize commercial units with wide front access.</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="media-wrapper">
+          <video src="location3.mp4" autoplay loop muted playsinline controls></video>
+        </div>
+        <div class="gallery-caption">
+          <h4>Thriving Commercial Neighborhood</h4>
+          <p>Surrounded by active eateries and established local businesses.</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="media-wrapper">
+          <video src="location4.mp4" autoplay loop muted playsinline controls></video>
+        </div>
+        <div class="gallery-caption">
+          <h4>Direct Road Connectivity & Shade</h4>
+          <p>Easy entry/exit right off the main road with natural tree cover.</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="media-wrapper">
+          <video src="location5.mp4" autoplay loop muted playsinline controls></video>
+        </div>
+        <div class="gallery-caption">
+          <h4>Expansive Customer Parking Zone</h4>
+          <p>Generous open ground for cars, two-wheelers, and transport vehicles.</p>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="media-wrapper">
+          <video src="location6.mp4" autoplay loop muted playsinline controls></video>
+        </div>
+        <div class="gallery-caption">
+          <h4>Complete Campus Panorama</h4>
+          <p>Full view of the Shopzat commercial premises in Kalantrewadi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Three-Level Shop Pricing -->
+  <section id="pricing">
+    <div class="section-header">
+      <span class="section-tag">Flexible Rental Options</span>
+      <h2>Choose the Right Shop Tier for Your Business</h2>
+      <p>Three thoughtfully designed shop categories to match startups, growing retailers, and flagship showrooms.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <!-- Tier 1: Basic -->
+      <div class="price-card">
+        <div>
+          <div class="tier-name">1. Basic Starter Shop</div>
+          <div class="tier-subtitle">Ideal for tea/snack stalls, mobile repair, barber, dairy, or daily essentials</div>
+          <div class="price-amount">₹4,500 – ₹6,500 <span>/ month</span></div>
+          <ul class="tier-features">
+            <li>Compact, high-visibility highway-side unit</li>
+            <li>Easy walk-in access from road & market</li>
+            <li>Shared customer car & bike parking</li>
+            <li>24/7 water supply & clean toilet access</li>
+            <li>24/7 nearby landowner support</li>
+          </ul>
+        </div>
+        <button class="btn-tier" onclick="selectPlan('Basic Starter Shop (₹4,500 - ₹6,500/mo)')">Select Basic Shop</button>
+      </div>
+
+      <!-- Tier 2: Medium -->
+      <div class="price-card featured">
+        <span class="popular-tag">Most Popular</span>
+        <div>
+          <div class="tier-name">2. Medium Standard Shop</div>
+          <div class="tier-subtitle">Great for grocery stores, medical/pharmacy, hardware, agro-center, or cafe</div>
+          <div class="price-amount">₹8,000 – ₹12,000 <span>/ month</span></div>
+          <ul class="tier-features">
+            <li>Spacious shop floor with strong shutter frontage</li>
+            <li>Prime highway-touch signboard visibility</li>
+            <li>Dedicated front customer parking zone</li>
+            <li>Cool tree-shaded frontage for customer comfort</li>
+            <li>24/7 water supply, clean toilets & owner support</li>
+          </ul>
+        </div>
+        <button class="btn-tier" onclick="selectPlan('Medium Standard Shop (₹8,000 - ₹12,000/mo)')">Select Medium Shop</button>
+      </div>
+
+      <!-- Tier 3: Premium Permanent -->
+      <div class="price-card">
+        <div>
+          <div class="tier-name">3. Permanent Showroom Shop</div>
+          <div class="tier-subtitle">Built for clothing & garment showrooms, electronics, jewelry, or brand outlets</div>
+          <div class="price-amount">₹15,000 – ₹22,000 <span>/ month</span></div>
+          <ul class="tier-features">
+            <li>Large permanent RCC/premium finished retail space</li>
+            <li>Maximum highway frontage & grand display area</li>
+            <li>Priority VIP car parking right outside your store</li>
+            <li>Custom interior branding & heavy power readiness</li>
+            <li>24/7 water supply, clean toilets & immediate owner support</li>
+          </ul>
+        </div>
+        <button class="btn-tier" onclick="selectPlan('Permanent Showroom Shop (₹15,000 - ₹22,000/mo)')">Select Permanent Shop</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Application / Enquiry Form -->
+  <section id="enquiry">
+    <div class="section-header">
+      <span class="section-tag">Reserve Your Space</span>
+      <h2>Ready to Apply? Send Your Shop Enquiry</h2>
+      <p>Fill out your details below or call our helpline directly to schedule a site visit in Kalantrewadi.</p>
+    </div>
+
+    <div class="contact-section">
+      <form id="shopEnquiryForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Mobile / WhatsApp Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="e.g. 9876543210" required />
+          </div>
+
+          <div class="form-group">
+            <label for="businessType">Type of Business *</label>
+            <input type="text" id="businessType" name="businessType" placeholder="e.g. Clothing Store, Medical, Cafe" required />
+          </div>
+
+          <div class="form-group">
+            <label for="shopTier">Preferred Shop Category *</label>
+            <select id="shopTier" name="shopTier" required>
+              <option value="">-- Choose Shop Level --</option>
+              <option value="Basic Starter Shop (₹4,500 - ₹6,500/mo)">Basic Starter Shop (Small)</option>
+              <option value="Medium Standard Shop (₹8,000 - ₹12,000/mo)">Medium Standard Shop (Good Space)</option>
+              <option value="Permanent Showroom Shop (₹15,000 - ₹22,000/mo)">Permanent Rich Shop (Clothes / Showroom)</option>
+            </select>
+          </div>
+
+          <div class="form-group full">
+            <label for="message">Additional Requirements or Preferred Visit Date</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell us when you would like to visit or any specific space requirements..."></textarea>
+          </div>
+
+          <div class="form-group full">
+            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+              Submit Shop Application ✓
+            </button>
+          </div>
+        </div>
+        <div id="formStatus" class="form-status"></div>
+      </form>
+
+      <div class="contact-info-box">
+        <div>
+          <h3>Direct Helpline & Support</h3>
+          <p style="color: #cbd5e1; font-size: 0.95rem;">
+            Have questions about rent, deposit, or shop dimensions? Reach out directly—we're happy to show you around!
+          </p>
+
+          <ul class="contact-details">
+            <li>
+              <strong>📞 24/7 Helpline Numbers</strong>
+              <a href="tel:+919068844796">+91 90688 44796</a><br />
+              <a href="tel:+919915322237">+91 99153 22237</a>
+            </li>
+            <li>
+              <strong>✉️ Email Support</strong>
+              <a href="mailto:virajyelave@gmail.com">virajyelave@gmail.com</a>
+            </li>
+            <li>
+              <strong>📍 Site Address</strong>
+              <span style="color: #f8fafc; font-size: 0.95rem;">
+                Kalantrewadi, Umbraj, Karad, Satara<br />
+                (Near Village Council Kalantrewadi)
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="owner-badge">
+          🏡 <strong>24/7 Landowner On-Site Advantage:</strong><br />
+          The landowner lives right near the property, ensuring fast support, clean facilities, and reliable security round the clock.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p><strong>Shopzat Commercial Rentals</strong> • Kalantrewadi, Umbraj, Karad, Satara</p>
+    <p style="margin-top: 0.4rem;">Highway-Touch Shops | Car Parking | 24/7 Water & Owner Support</p>
+  </footer>
+
+  <script>
+    // Pre-select shop tier when clicking a pricing button
+    function selectPlan(planName) {
+      const selectEl = document.getElementById('shopTier');
+      selectEl.value = planName;
+      document.getElementById('enquiry').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Handle enquiry form submission & open pre-filled email/confirmation
+    document.getElementById('shopEnquiryForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('fullName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const business = document.getElementById('businessType').value.trim();
+      const tier = document.getElementById('shopTier').value;
+      const msg = document.getElementById('message').value.trim();
+
+      const statusBox = document.getElementById('formStatus');
+      statusBox.style.display = 'block';
+      statusBox.innerHTML = `Thank you, <strong>${name}</strong>! Your enquiry for <strong>${tier}</strong> is ready. Opening your email app to send directly to <strong>virajyelave@gmail.com</strong> (or call us now at <strong>9068844796</strong>).`;
+
+      const subject = encodeURIComponent(`Shopzat Rental Enquiry - ${name} (${tier})`);
+      const body = encodeURIComponent(
+        `Hello Shopzat Team,\n\n` +
+        `I would like to apply for a commercial shop at Kalantrewadi, Umbraj, Karad.\n\n` +
+        `Name: ${name}\n` +
+        `Phone: ${phone}\n` +
+        `Business Type: ${business}\n` +
+        `Selected Shop Tier: ${tier}\n` +
+        `Notes / Visit Date: ${msg || 'Not specified'}\n\n` +
+        `Please get in touch with me.`
+      );
+
+      window.location.href = `mailto:virajyelave@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+
+</body>
+</html>
